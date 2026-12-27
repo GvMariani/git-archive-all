@@ -7,6 +7,7 @@ Group:		Development/Tools
 Url:		https://github.com/Kentzo/git-archive-all
 Source0:	https://github.com/Kentzo/git-archive-all/archive/%{version}/%{name}-%{version}.tar.gz
 Patch0:	git-archive-all-1.24.0-fix-python-shebang.patch
+BuildRequires:	make
 BuildArch:	noarch
 Requires:		git-core
 
